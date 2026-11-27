@@ -1,5 +1,13 @@
-
+import os
 import streamlit as st
+
+try:
+    for key in ["GROQ_API_KEY", "GEMINI_API_KEY"]:
+        if key in st.secrets:
+            os.environ[key] = st.secrets[key]
+except FileNotFoundError:
+    pass
+
 from services.chatbot_service import get_chatbot_response
 from services.dataset_service import products
 st.set_page_config(
