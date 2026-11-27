@@ -1,0 +1,18 @@
+
+record_id,record_type,name,category,price,size,color,stock,question,answer,description
+1,Product,Classic Cotton Kurti,Women,2500,Small|Medium|Large,Black,15,,,Comfortable cotton kurti for daily wear
+2,Product,Embroidered Lawn Suit,Women,4500,Small|Medium|Large,White,10,,,Elegant embroidered lawn suit
+3,Product,Men Casual Shirt,Men,2200,Medium|Large|XL,Blue,20,,,Casual cotton shirt for men
+4,Product,Denim Jeans,Men,3500,30|32|34|36,Dark Blue,12,,,Regular fit denim jeans
+5,Product,Printed Summer Dress,Women,3200,Small|Medium|Large,Pink,8,,,Lightweight printed summer dress
+6,Product,Kids Cotton Suit,Kids,1800,2-3 Years|4-5 Years|6-7 Years,Yellow,18,,,Soft cotton outfit for children
+7,Product,Formal Waistcoat,Men,5000,Medium|Large|XL,Black,5,,,Traditional formal waistcoat
+8,Product,Two Piece Lawn Suit,Women,3800,Small|Medium|Large,Green,14,,,Stylish two piece lawn suit
+9,FAQ,,Delivery,,,,,What is your delivery time?,Orders are delivered within 3 to 5 working days.,
+10,FAQ,,Delivery,,,,,What are the delivery charges?,Standard delivery charges are Rs. 200.,
+11,FAQ,,Payment,,,,,Do you offer cash on delivery?,Yes we offer Cash on Delivery (COD).,
+12,FAQ,,Returns,,,,,Can I return a product?,Products can be returned within 7 days if unused and in original condition.,
+13,FAQ,,Exchange,,,,,Can I exchange my product?,Exchanges are available within 7 days subject to stock availability.,
+14,Policy,Free Delivery,Delivery,,,,,,Free delivery is available on orders above Rs. 8000.,
+15,Policy,Order Cancellation,Orders,,,,,,You can request cancellation before your order is dispatched.,
+16,Policy,Customer Support,Support,,,,,,Contact support at support@stylehub.example.,
